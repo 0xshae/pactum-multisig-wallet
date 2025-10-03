@@ -86,14 +86,6 @@ The `destroyMultisig` function uses `clear_prefix` to clean up all related stora
    - Recurring payments
    - Time-locked transactions
 
-## 🏛️ Architecture & Design
-
-This pallet is built on a "wallet-first" stateful model, where each multisig is a persistent on-chain entity. This design choice, inspired by Gnosis Safe, allows the wallet to have its own sovereign `AccountId`, enabling it to hold funds and interact with other pallets as a first-class on-chain citizen.
-
-The logic of the pallet is designed with a "fail fast" and "secure by default" philosophy. All extrinsics perform rigorous validation checks upfront before making any state changes.
-
-
-
 ### State Transition Function (STF): A Step-by-Step Logic Guide
 
 The pallet's behavior is defined by its five core extrinsics. Here is a detailed breakdown of the implementation logic and the thought process behind each one.
